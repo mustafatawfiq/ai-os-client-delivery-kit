@@ -13,7 +13,7 @@ it and apply it to the client in front of you.
 ## Install
 
 ```
-git clone <this repo>
+git clone https://github.com/mustafatawfiq/ai-os-client-delivery-kit.git
 cd ai-os-client-delivery-kit
 ./install.sh /path/to/your-ai-os
 ```

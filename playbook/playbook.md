@@ -77,20 +77,23 @@ Think of a spreadsheet and Excel. Your numbers live in the file. Excel is only t
 What goes in the folder is the **Four Cs**, and they are the vocabulary this whole playbook uses:
 
 > **Context**
+> **What the AI knows about you:** your team, your tools, your voice, your business, your priorities. Without this, every answer comes back generic, because the AI knows nothing about the business it is answering for.
 > **Connections**
+> **What the AI can reach.** On its own, the tool can search the web, and your important business data is not on the web. Connections wire it into the tools and databases where that data actually lives. The wiring is an MCP server, an API, or a command-line tool: three standard ways for one program to reach another.
 > **Capabilities**
+> **What it can do with what it reaches.** In practice this means skills: reusable recipes for the work you do repeatedly, your standard procedures handed to the OS so it performs them as consistently as a trained employee would.
 > **Cadence**
+> **When it acts on its own:** the schedules, triggers, and background runs that keep working while your laptop is closed.
 
 An easy way to see what this changes: open a brand new session and ask it something about your business. The answer will be generic, because nothing in that session knows anything about you. An AI OS exists so the same question gets answered by something that already knows the business. The four layers above are how you get from the first answer to the second.
 
-*Diagram: THE OS: A FOLDER / 4 CADENCE / when it acts on its own / 3 CAPABILITIES / what it can do · skills / 2 CONNECTIONS / what it can reach / 1 CONTEXT / what it knows · the base / each layer stands on the one below / THE TOOL / Claude Code, or any / program that can act / runs the folder / is not the folder*
+*Diagram: THE OS: A FOLDER / 4 CADENCE / when it acts on its own / 3 CAPABILITIES / what it can do · skills / ↑ an operating system you work from / ↓ a second brain / 2 CONNECTIONS / what it can reach / 1 CONTEXT / what it knows · the base / each layer stands on the one below / THE TOOL / Claude Code, or any / program that can act / runs the folder / is not the folder*
 
 **The order matters.** The four build on each other, one to four. There is no point scheduling work the system cannot reach, and no point giving it skills before it knows the business. The same order runs through the rest of this playbook: a client who is given the scheduling before the knowledge ends up with a system that acts on its own while knowing nothing.
 
-Two more things finish the definition.
-
 - **The folder is the OS. The tool is not.** The same folder can run under Claude Code on your laptop, under Claude Code on a server, or under a different tool entirely. Tools change quickly. The folder does not, because everything that matters is in the files.
-- **What an AI OS is not:** not an app you ship, not a chatbot, and not Claude Code itself. This matters throughout the rest of the playbook, because what you give a client is never the tool. It is the folder, or the results it produces.
+- **Half of it is a second brain. All of it is an operating system.** Context and connections make a system that knows the business and can reach it: a second brain. Capabilities and cadence are what turn it into an operating system you work from.
+- **What an AI OS is not:** not an app you ship, not a chatbot, not only a second brain, and not Claude Code itself. This matters throughout the rest of the playbook, because what you give a client is never the tool. It is the folder, or the results it produces.
 
 ### Where to learn and build, as of August 2026
 
@@ -98,7 +101,7 @@ Two more things finish the definition.
 - **The follow-up:** [5 Hacks to Instantly Level Up Your AI OS](https://youtube.com/watch?v=Ek1NBfnnTH0).
 - **The AIS-OS repo and the free community,** where both are distributed. The /audit skill there grades an OS across the Four Cs.
 
-This section reflects that material as it stands in August 2026. If you have not built your own OS yet, start there before any client conversation, because everything from Section 2 onward assumes you have lived in one.
+This section reflects that material as of August 2026. If you have not built your own OS yet, start there first: everything from Section 2 onward assumes you have lived in one.
 
 ## The delivery decisions
 
@@ -339,6 +342,7 @@ The five decisions from Section 2, answered for this model:
 > **1.** Operate the accounts the system runs on.
 > **2.** Respond to an alert: read it, know what to click or who to call.
 > **3.** Edit the knowledge base when the business changes.
+> If no such person exists, this model is not available yet. Use Model 2, or create that person first through Model 4 or 5. **The question is whether they will actually do the work, not whether they could understand it.**
 
 ### Where it goes wrong
 
@@ -380,6 +384,7 @@ The five decisions from Section 2, answered for this model:
 > **Gate 1. Install and connect, alone.** From a one-page setup sheet, the person installs the tool, signs in, opens the folder, and authorizes the connections. Time limit one hour, no calls to you.
 > **Gate 2. Operate for a week.** The person runs the prepared workflows on real tasks for a week without contacting you.
 > **Gate 3. Recover from the most common failure.** A connection has expired. The person re-authorizes it from a one-paragraph instruction, unaided. This gate matters most, because the expired connection is the failure they will actually meet.
+> **If your client cannot pass these gates, this model is not available to you as written.**
 
 ### The failure routes
 
@@ -440,7 +445,7 @@ This is the test from Model 3, asked early. It has to be one person, not a depar
 
 Listen to what they ask for. "We want the reports" means results, so Model 1 or 2, and the surface decision from Section 2 picks between them. "We want to be able to do this ourselves" means capability, so Model 3 or 4, and Question 1 picks between them.
 
-*Diagram: WHAT ARE THEY BUYING? / outputs / capability / Do they want to see / the system working? / Who operates it / day to day? / no / yes / their team / the person / MODEL 1 / sell the outputs / MODEL 2 / run it for them / MODEL 3 / in their house / MODEL 4 / their own OS / Question 1 comes first: if nobody at the client can run a live system, only Models 1, 2 and 5 are open. / One more case on the right branch: they want the skill, not a system. That is Model 5, teaching.*
+*Diagram: WHAT ARE THEY BUYING? / outputs / capability / Do they want to see / the system working? / Who operates it / day to day? / no / yes / their team / the person / MODEL 1 / sell the outputs / MODEL 2 / run it for them / MODEL 3 / in their house / MODEL 4 / their own OS / Question 1 comes first: if nobody at the client can run a live system, only Models 1, 2 and 5 are open. / One more case on the right branch: they want the skill, not a system. That is Model 5, teaching. / Before committing, read the licence of every tool in the build: some, like n8n, restrict hosting for others or white-label use.*
 
 ### Two things that can change the answer
 
@@ -533,6 +538,7 @@ When the accounts belong to the client, working out who pays is easy: their acco
 
 > **Two things to know about that limit**
 > It is a **monthly** limit. There is no daily one. So the alert is what gives you early warning, and it has to sit low enough to leave you time to react.
+> On other providers, look for the same pattern: one workspace per system, one key, a limit, and an alert below it.
 
 **There is a third thing to watch: what one normal run costs.** A run costing many times that is usually the earliest sign a change broke something, well before it becomes a billing problem.
 
@@ -573,12 +579,16 @@ An AI OS is the four layers from Section 1, in a folder. At handover each layer 
 
 > **Context · moves as files**
 > Go through the files twice before anything moves. **First for things that are not theirs:** your own notes, other clients' names, your internal pricing. All of it comes out.
+> **Then for things that are out of date:** stored copies of information that changes. Replace them with pointers to the client's live sources wherever you can, so the OS reads the current version instead of an old one.
 > **Capabilities · only if self-contained**
 > A skill that reads from your own shared toolkit stops working the day the folder leaves your machine. **Copy the reusable parts into the client's repository,** so their folder holds its own versions and nothing reaches back to yours.
+> Ownership follows Rule 5: what was built for them becomes theirs, what you reuse is licensed to them as their own copy, and all of it transfers on final payment.
 > **Connections · never move**
 > A permission granted to an application cannot be handed over. **The client connects the account again,** to an application registered in their own environment, because that application belongs to them (Section 6). New API keys are created inside their environment.
+> **Never copy a secret across. Create the new one, then replace the old:** once you have seen a secret you still effectively have it, so every credential you ever touched has to be replaced.
 > **Cadence · has to be built again**
 > A schedule belongs to the account it runs on. Your scheduled jobs, your timers, and your hosted automations all stop when your access does, and nothing on the client's side picks them up.
+> **Every schedule is created again on their accounts,** with the monitoring pointed at them first, so the first missed run alerts their operator rather than nobody.
 
 *Diagram: 1 OPERATOR / confirmed / 2 FILES + SKILLS / land in their repo / 3 CONNECTIONS / created again, theirs / 4 CADENCE / rebuilt on their accounts / 5 PARALLEL RUN / verify live, their side / 6 THEIR NAME / repo · domain · billing / 7 LIMITS SET / in their console / 8 REPLACE KEYS, / REMOVE SELF / step 6 waits: these are the moves / that break connected services / the eight steps in order. everything is checked and working on / the client's side before anything with their name on it moves*
 
@@ -602,11 +612,13 @@ The same eight steps, as a list you can check. There is a printable version in t
 - [ ] The repository in their organisation: cleaned, self-contained, ownership assigned.
 - [ ] A one-page runbook a stranger could follow.
 - [ ] A list of every credential: keys, connected apps, webhooks and schedules, each with where it now lives.
+- [ ] Any secret that had to pass between you moved through a password manager share or a one-time link, never chat or email.
 - [ ] Connections created again under their application, and every credential you touched replaced.
 - [ ] Schedules on their accounts, with monitoring alerting their operator.
 - [ ] Limits and alerts set in their console, with them in the room.
 - [ ] A named operator who passed the test, and a check scheduled and owned by a job title.
 - [ ] Ownership assigned in writing, effective on final payment.
+- [ ] The walkthrough call recorded, and the recording stored with the runbook.
 - [ ] The corrections log handed over with the system (Section 7). The record of what went wrong and how it was fixed is part of the system now.
 
 ### After the handover
@@ -696,7 +708,7 @@ Every client relationship ends eventually, and this section is how to end one cl
 
 Ending is the setup run backwards, and it is short if the exit was built early (Rule 3), because the list of credentials already covers everything here. The six steps are the same whoever ended it:
 
-1. **Revoke your access, and replace every key.** Every access they gave you is revoked: the shared drive, the CRM login, the mailbox access, the repository. Every credential you ever held is replaced on their side, because once you have seen a secret you still effectively have it until it changes.
+1. **Revoke your access, and replace every key.** Every access they gave you is revoked: the shared drive, the CRM login, the mailbox access, the repository. Every credential you ever held is replaced on their side, because once you have seen a secret you still effectively have it until it changes. Give this a deadline and put it in the closing document: within 24 hours of the last day.
 2. **Their data goes back, or goes away.** Everything of theirs inside your system: what they sent you, their knowledge folder, and anything their material passed through. Return it, or delete it and confirm that in writing. "We probably still have some of it somewhere" does not count.
 3. **Your schedules stop, and you check that they did.** Every scheduled job you ran for them is switched off, working from the list rather than from memory. A forgotten schedule still running after the relationship ended is awkward at best.
 4. **The archive is handed over.** Past work, in a form they can use without you. In Model 1 this is most of the ending, and it is what makes "no handover" a fair description rather than an excuse.
@@ -753,6 +765,7 @@ The fix is to let things flow in one direction only. Five rules:
 **Rule 5 is the legal version of the same arrangement.** Their copy is assigned or licensed to them, and the reusable part stays yours. Working this way is what makes that clause true in practice rather than only on paper: what you licensed them really is a separate copy, and what you kept really is separate.
 
 > **Why this is worth the effort**
+> It is also what lets your business keep improving. Because your own version is written in general terms, every client makes it better, and no client can take it with them when they go. The closing document in Section 10 says exactly that.
 
 ## The toolkit
 
@@ -775,6 +788,7 @@ It is a public repository, with no signup and nothing to join. It installs into 
 It does not replace the /audit skill or anything else in the AIS-OS material. It runs your existing check once per client rather than writing a new one. Removing it is defined too: it takes away its own folders and skills and leaves every piece of client data exactly where it was.
 
 > **The repo**
+> github.com/mustafatawfiq/ai-os-client-delivery-kit
 
 ## The checklists
 
@@ -797,7 +811,7 @@ The sections explain the reasoning. These lists are for the day itself. Each say
 
 ### D. Ending · prevents an ending that leaves things behind
 
-- [ ] Every access they gave you: revoked.
+- [ ] Every access they gave you: revoked, within 24 hours of the last day.
 - [ ] Every credential you ever held: replaced on their side.
 - [ ] Their data: returned, or deleted with written confirmation.
 - [ ] Your scheduled jobs for them: switched off, and checked against the list.
