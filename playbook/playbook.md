@@ -47,7 +47,7 @@ Those questions get answered either way. If you do not answer them, they get set
 
 ### What is in it
 
-**Part one is about one client.** It follows the order the work happens in: the five things you have to decide, the rules that hold whatever you decide, the five ways you can deliver and how to pick one, and then building, running, handing over, and ending.
+**Part one is about one client.** It follows the order the work happens in: the five things you have to decide, the rules that hold whatever you decide, the five ways you can deliver and how to pick one, and then the stages of the work itself: building with the exit in mind, running the system, handing it over, moving it onto the client's accounts if it started on yours, and ending the project.
 
 **Part two is about more than one client at a time:** keeping them separate, and reusing your own work across them without one client's material ever reaching another. The appendix is six checklists, written to be printed and used on the day.
 
@@ -113,11 +113,11 @@ Before you build anything for a client, five things must be decided: who owns th
 > - The keys end up wherever they were first pasted.
 > - The client's view of the system ends up being whatever screen happened to exist.
 
-*Diagram: OWNERSHIP / whose name is on / the accounts? / you / client / KEYS / who holds and uses / the credentials? / you / client / OPERATION / who runs it, who / keeps it alive? / you / client / SURFACE / what does the / client touch? / nothing / their own OS / CARE / who tends it / over time? / you / client*
+*Diagram: OWNERSHIP / who owns / the accounts? / you / client / KEYS / who holds and uses / the credentials? / you / client / OPERATION / who runs it, who / keeps it alive? / you / client / SURFACE / what does the / client touch? / nothing / their own OS / CARE / who tends it / over time? / you / client*
 
-### 1. Ownership: whose name is on the accounts?
+### 1. Ownership: who owns the accounts the system runs on?
 
-This covers the accounts themselves, the billing, the data, and the code repository. Whoever holds an account is the one who signed that vendor's terms, and for regulated data, the data processing agreement. The legal responsibility sits with them.
+For example, the account that pays for the AI model, or the server the system runs on: is it under your name, or under the client's name? This covers the accounts themselves, the billing, the data, and the code repository. Whoever holds an account is the one who signed that vendor's terms, and for regulated data, the data processing agreement. The legal responsibility sits with them.
 
 **The sensible default:** the client owns every account that carries their identity, their data, or their relationship with a vendor.
 
@@ -125,7 +125,7 @@ This covers the accounts themselves, the billing, the data, and the code reposit
 
 ### 2. Keys: who holds and uses the credentials day to day?
 
-This is a different question from ownership. It asks whose vault the keys sit in, and whose systems the connections are registered in. The common arrangement is that the client owns the accounts and you hold the keys you work with every day. Whoever holds those keys is the one a breach would run through.
+This is a different question from ownership. It asks which vault the keys sit in, yours or the client's, and which systems the connections are registered in. The common arrangement is that the client owns the accounts and you hold the keys you work with every day. Whoever holds those keys is the one a breach would run through.
 
 **The sensible default:** the keys are created inside the client's own systems, and you are given access to use them.
 
@@ -233,7 +233,7 @@ There are five reasonable ways to deliver AI OS work to a client. They differ in
 
 The fix is to pick a delivery model on purpose, before you build. **Read all five before you choose.** Two of them come with a test you run with the client first. If the client does not pass it, the model is not available to you yet, and the section tells you where to go instead. That is something you check with them, not something this playbook decides for you.
 
-*Diagram: OWNERSHIP / KEYS / OPERATION / SURFACE / CARE / 1 · sell the outputs / you / you / you / none / you / 2 · run it for them / client / you / priced / you / thin / you / priced / 3 · in their house / client / client / client / theirs / client / support opt. / 4 · their own OS / client / client / client / theirs / client / care plan opt. / 5 · teach / client / client / client / theirs / client*
+*Diagram: OWNERSHIP / KEYS / OPERATION / SURFACE / CARE / 1 · sell the outputs / you / you / you / none / you / 2 · run it for them / client / you / priced / you / thin / you / priced / 3 · in their house / client / client / client / their OS / client / support opt. / 4 · their own OS / client / client / client / their OS / client / care plan opt. / 5 · teach / client / client / client / their OS / client*
 
 If this already describes you, with a live client system running on your own accounts, read Model 3 to see where you are heading, then go straight to Section 9.
 
@@ -293,7 +293,7 @@ The five decisions from Section 2, answered for this model:
 | SURFACE | Thin: a dashboard, a chat channel with an approval step, outputs in their tools, or nothing |
 | CARE | You, priced |
 
-**This is the usual split: their accounts, your keys.** The accounts are in the client's name, so the vendor relationships and the legal responsibility are theirs. The keys are created inside their systems, and you hold and use them every day, because you are the one running it.
+**This is the usual split: their accounts, your keys.** The accounts are in the client's name, so the vendor relationships and the legal responsibility sit with the client. The keys are created inside their systems, and you hold and use them every day, because you are the one running it. The folder itself runs on something the client owns, a server, a VPS, or a machine in their cloud account, and you operate it there rather than from your own laptop.
 
 **What you charge for:** the build once, and the running monthly, as two separate lines. The monthly fee is not padding. It pays for the monitoring, the corrections, the audits, and for being the person who gets woken up when something breaks at six in the morning.
 
@@ -320,13 +320,13 @@ In this model, you build inside the client's accounts from day one, then step ba
 > **The mistake this model prevents**
 > A handover that turns into a migration project bolted onto the end of a build.
 > - Weeks of moving accounts, creating new credentials, and chasing connections that broke, while the client wonders why leaving you is this hard.
-> - There is one cause: the system was built on your side instead of theirs.
+> - There is one cause: the system was built on your side instead of the client's.
 
 **What they are buying:** a system they own from the first day, your work building it, and then less and less of you.
 
 The five decisions from Section 2, answered for this model:
 
-| OWNERSHIP | Client, from day one |
+| OWNERSHIP | Client, from day one. The folder runs on their server or a machine they own |
 | --- | --- |
 | KEYS | Client. Keys are issued inside their systems; you hold access, not copies |
 | OPERATION | They run it, on their accounts |
@@ -357,16 +357,16 @@ The five decisions from Section 2, answered for this model:
 
 ## Set up their own AI OS, and teach them
 
-In this model, you set up an AI OS on the client's own machine and teach them to drive it. You deliver capability, not operation.
+In this model, you set up an AI OS on the client's own machine and teach them to drive it. It is an AI OS without the cadence layer: nothing runs by itself.
 
 > **The mistake this model prevents**
 > Confusing an assistant with an automation. You will hear a warning, and it is a correct one: do not give a non-technical client a system that acts on its own. That warning is about automation that runs unattended. This model does not deliver that.
-> - What it delivers is an assistant the client drives, with a person approving each action: their machine, their subscription, their folder, their hands. The risk is a different one.
+> - What it delivers is an assistant the client drives: a person asks, checks what it proposes, and approves. Model 3 is the full system with cadence, running on its own inside the client's accounts; this one runs only when a person drives it.
 > - The mistake happens in both directions: refusing this model because unattended automation would be unsafe, or selling this model and quietly wiring unattended automation into it anyway.
 
 *Diagram: WHAT MODEL 4 DELIVERS / the client asks / the OS proposes / a person approves / then it acts / WHAT IT NEVER INCLUDES / a schedule fires / the OS decides / nobody approves / it acts on their customers / unattended automation is a different risk class: operated and priced, which is Model 2*
 
-**What they are buying:** their own AI OS, and the ability to use it. The second part is most of the work.
+**What they are buying:** their own AI OS, and the ability to use it, which is most of the work.
 
 The five decisions from Section 2, answered for this model:
 
@@ -377,7 +377,7 @@ The five decisions from Section 2, answered for this model:
 | SURFACE | Their own OS, driven by them |
 | CARE | Client, once taught; optionally you, under a care plan |
 
-**What you charge for:** the setup, the preparation of the folder and the workflows, and the teaching. What you are actually delivering is that they use it. An OS installed correctly and never opened is a failed delivery of this model, even when every file is in place.
+**What you charge for:** the setup, the folder and the workflows, and the teaching. What you are actually delivering is that they use it: an OS installed correctly and never opened is a failed delivery of this model.
 
 > **The client test: three gates**
 > Run this with the actual person who will use the OS, before you commit to the model.
@@ -402,7 +402,7 @@ The five decisions from Section 2, answered for this model:
 
 ## Teach them to build it
 
-In this model, you teach and the client builds. You never touch their system, and everything they build is theirs.
+In this model, you teach and the client builds. You never touch their system, and everything they build belongs to them.
 
 > **The mistake this model prevents**
 > Becoming responsible for results you have no control over. There are two ways this happens, and both end with you carrying systems you cannot touch.
@@ -418,7 +418,7 @@ In this model, you teach and the client builds. You never touch their system, an
 ### Where it goes wrong
 
 - **Teaching turns into touching.** The moment you go into their system "to fix it quickly", you are using their credentials with no agreement covering it. Keep it physical: their hands on the keyboard, not yours.
-- **The risk stays with them, in writing.** Put it in the agreement that whatever they build from your teaching is theirs, built at their own risk.
+- **The risk stays with them, in writing.** Put it in the agreement that whatever they build from your teaching belongs to them, built at their own risk.
 
 **Choose this model when** the client already has the technical footing and wants to be independent. It is also the natural starting point for the whole progression, which Section 5 sets out.
 
@@ -439,7 +439,7 @@ This section helps you choose the right model for the client in front of you. Tw
 
 ### Question 1. Is there a person at the client who can run a live system?
 
-This is the test from Model 3, asked early. It has to be one person, not a department, and they have to be able to operate the accounts, react to an alert, and update the knowledge base when the business changes. If there is no such person, the models open to you are 1, 2 and 5.
+This is the test from Model 3, asked early. It has to be one person, not a department, and they have to be able to operate the accounts, react to an alert, and update the knowledge base when the business changes. If there is no such person, the models open to you are 1, 2 and 5. Model 5 stays open because teaching is how that person gets created.
 
 ### Question 2. Are they buying results, or the ability to do it themselves?
 
@@ -567,7 +567,7 @@ This section is for the day the system moves into the client's hands. It explain
 
 > **The problem this section prevents**
 > Copying the system across instead of building it again in the client's accounts. Copying is the obvious way to do it: zip the folder, send the environment file, share the passwords. It looks finished, because the system runs. But:
-> - Every copied secret now exists in two places, and nobody in particular is responsible for it.
+> - Every key inside that copy was created under your accounts, so the API key is still billed to you. Deleting your own copy changes none of that: their system keeps running on your identity.
 > - The connections still run through an application registered under your account, and the schedules still fire from your machine.
 > - The responsibility that was supposed to move did not move, because copying files does not move who is responsible.
 
@@ -603,7 +603,7 @@ An AI OS is the four layers from Section 1, in a folder. At handover each layer 
 5. **Set the limits and alerts in their console, together.** This is part of the handover, not admin: the person who will read the logs should be sitting next to you when the limit is set. It is the same guardrail as Section 7, now on their side. The point is that a runaway loop stops at a number the client chose, rather than on their card.
 6. **Replace every credential, then remove yourself.** Every credential you ever held is replaced. Your own access is revoked. If a support agreement keeps you involved, whatever access you keep is granted again under that agreement, deliberately limited, rather than left over from the build.
 
-*Diagram: why the eight steps exist: the same system, copied on the left, rebuilt on the right / IF YOU COPY IT / zip the folder, send the environment file / each secret now exists in two places / the connected app is still registered to you / the schedules still fire from your machine / your access still works, and is unchanged / SO THE RESPONSIBILITY DID NOT MOVE / IF YOU REBUILD IT / created new, inside their accounts / every secret is new, and only theirs / their connected app, their permission / their schedules, on their accounts / your old keys replaced, access removed / SO THE RESPONSIBILITY MOVED WITH IT*
+*Diagram: why the eight steps exist: the same system, copied on the left, rebuilt on the right / IF YOU COPY IT / zip the folder, send the environment file / each key inside is still issued to you / the connected app is still registered to you / the schedules still fire from your machine / your access still works, and is unchanged / SO THE RESPONSIBILITY DID NOT MOVE / IF YOU REBUILD IT / created new, inside their accounts / every secret is new, and only theirs / their connected app, their permission / their schedules, on their accounts / your old keys replaced, access removed / SO THE RESPONSIBILITY MOVED WITH IT*
 
 ### The shortest version that still counts as a handover
 
@@ -635,7 +635,7 @@ This section is the way out of the most common trap: a live client system runnin
 
 > **The problem this section prevents**
 > Being the one thing that can stop the client working. This section is for anyone with a live client system running on their own accounts. If that is you, this is where you are today:
-> - The client's work depends on systems only you can reach. If you are away, unwell, or in the middle of a disagreement, their business waits, and nobody can even log in to look.
+> - The API key is billed to you, the connected app is registered to you, and the schedules run from your machine. Even if the client holds a copy of the folder, their business runs on your identity. If you are away, unwell, or in the middle of a disagreement, their business waits, and nobody can even log in to look.
 > - Every credential of theirs in your vault means a breach of yours becomes a breach at a company you do not work for.
 > - When the relationship ends, neither side can end it cleanly. They cannot replace you safely, and you cannot leave without breaking something.
 
