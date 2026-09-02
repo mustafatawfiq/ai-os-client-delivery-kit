@@ -796,7 +796,33 @@ The sections explain the reasoning. These lists are for the day itself. Each say
 
 ### A. New client, day one · prevents a delivery model nobody chose
 
+- [ ] Delivery model chosen on purpose, named in the agreement.
+- [ ] The five decisions written down: ownership, keys, operation, surface, care.
+- [ ] Accounts client-owned by default; any you hold is deliberate, priced and written down.
+- [ ] Connected apps registered in the client's environment.
+- [ ] One set of keys for this client: limited access, a spending limit, and an alert below it.
+- [ ] The exit started today: the list of credentials is open and being filled in.
+- [ ] Monitoring alerts whoever operates the system.
+- [ ] Ownership assigned in the agreement, your reusable parts excluded, transferring on final payment.
+- [ ] Care named: who looks after the system, and on what schedule.
+- [ ] Switch-off clause agreed, in both directions.
+
 ### B. Handover · prevents a copy that looks like a transfer
+
+- [ ] A named person passed the test: accounts, alerts, knowledge base.
+- [ ] The check is scheduled, owned by a job title, and reports to a shared inbox.
+- [ ] The repository is in their organisation: cleaned, self-contained, ownership assigned.
+- [ ] Runbook a stranger could follow, one page.
+- [ ] The credential list is complete: every key, connected app, webhook and schedule.
+- [ ] Secrets exchanged through a vault share or one-time link, never chat or email.
+- [ ] Connections created again under their own app, with nothing copied across.
+- [ ] Schedules built again on their accounts, with the monitoring pointed at them first.
+- [ ] Both sides ran in parallel and theirs passed: one full cycle of every schedule.
+- [ ] Anything with their name on it moved last: repository, domain, billing.
+- [ ] Limits and alerts set in their console, with them in the room.
+- [ ] Every credential you touched replaced; your access removed or granted again under the agreement.
+- [ ] Walkthrough call recorded, stored with the runbook.
+- [ ] Corrections log handed over with the system.
 
 ### C. The move · prevents moving everything at once
 
